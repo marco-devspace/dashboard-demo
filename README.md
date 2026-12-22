@@ -112,8 +112,6 @@ flowchart LR
     API -->|optional| SMTP[SMTP-Server]
 ```
  
-Die eingesetzten Technologien stehen im [Technologie-Stack](#technologie-stack).
- 
 ### Datenmodell (vereinfacht)
  
 ```mermaid
